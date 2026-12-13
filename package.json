@@ -8,7 +8,7 @@
   ],
   "dependencies": {
     "postcss": "8.5.25",
-    "sharp": "0.35.3"
+    "sharp": "0.35.5"
   },
   "scripts": {
     "dev": "npm run dev --workspace @nuwatt/observatory-web",
@@ -26,7 +26,7 @@
   },
   "overrides": {
     "postcss": "8.5.25",
-    "sharp": "0.35.3"
+    "sharp": "0.35.5"
   },
   "repository": {
     "type": "git",
